@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+
+# Runtime data (contains encrypted secrets and API keys)
+data/vault.dat
+data/config.json
+data/audit.log
+data/backups/
+data/.history
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.production
+
+# PyInstaller
+*.spec.bak
+
+# Build output (keep spec file)
+build/*.bak
+
+# OS
+Thumbs.db
+.DS_Store
